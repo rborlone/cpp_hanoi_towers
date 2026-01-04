@@ -1,0 +1,36 @@
+# Carpetas de compilación
+build/
+cmake-build-*/
+
+# Archivos compilados
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Ejecutables
+hello
+
+# Archivos de CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos temporales
+*.log
+*.tmp
